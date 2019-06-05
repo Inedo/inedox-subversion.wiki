@@ -1,8 +1,8 @@
 # Inedo Subversion Extension
 
-These extensions enable BuildMaster and Otter to interact with Subversion repositories.
+This extension enables BuildMaster and Otter to interact with Subversion repositories.
 
-#### Features:
+#### Features
 
  - Checkout SVN repositories
  - Update existing SVN working copies
